@@ -1,0 +1,2 @@
+Search Europe PMC with a custom query string.
+Use this when you need direct control over query syntax and sorting.

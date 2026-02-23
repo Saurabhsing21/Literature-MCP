@@ -1,0 +1,1 @@
+Return metadata about the configured Europe PMC endpoint and client settings.

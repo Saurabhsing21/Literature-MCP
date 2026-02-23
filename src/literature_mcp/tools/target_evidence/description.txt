@@ -1,0 +1,2 @@
+Collect target-centric literature evidence from Europe PMC.
+The tool scores and ranks returned articles for quick evidence review.

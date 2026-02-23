@@ -1,0 +1,2 @@
+Fetch one literature article by PMID.
+Use this to resolve a known publication into structured metadata.

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "literature-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "literature_mcp.cli",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "PYTHONPATH": "/Users/apple/Projects/Agent4agent/literature-mcp/src",
+        "LITERATURE_MCP_EUROPE_PMC_SEARCH_URL": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+        "LITERATURE_MCP_REQUEST_TIMEOUT_S": "20",
+        "LITERATURE_MCP_REQUEST_RETRIES": "2"
+      }
+    }
+  }
+}
